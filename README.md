@@ -668,10 +668,7 @@ Your support is greatly appreciated and motivates the continued development of u
 **Happy Learning and Keep Coding!**
 
 # 📜 License
-
-This project is licensed under the MIT License.
-
-You are free to use, study, modify, share, and contribute to this project according to the terms of the license.
+No license has been provided for this repository. All rights are reserved by default. Please contact the repository owner for permission before reusing or distributing its original content.
 
 # 👨‍💻 Author
 
