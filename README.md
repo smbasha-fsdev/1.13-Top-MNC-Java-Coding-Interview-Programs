@@ -681,8 +681,7 @@ Focused on Java programming, problem solving, software development, technical le
 # 🌐 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/shaikbasha-dev/
-- GitHub: https://github.com/smbashadev
-- Developer Portfolio: https://shaikbasha-dev.github.io/Developer-Portfolio-Project/
+- GitHub: https://github.com/smbasha-fsdev
 - Email: smbashadev@gmail.com
 
 Feel free to connect for professional networking, collaboration, knowledge sharing, and discussions related to Java, Full Stack Development, programming, and technical interview preparation.
